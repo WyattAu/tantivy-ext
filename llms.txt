@@ -1,0 +1,14 @@
+# tantivy-ext
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [tantivy-helper](https://docs.rs/tantivy-helper): v?, 
+
+## Docs
+
+- [tantivy-ext site](https://tantivy-ext.wyattau.com/)
+- [Source](https://github.com/WyattAu/tantivy-ext)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
