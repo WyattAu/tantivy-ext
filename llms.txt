@@ -1,10 +1,10 @@
 # tantivy-ext
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Full-text search for Rust: Tantivy wrapper with autocomplete, highlighting, and typed queries. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [tantivy-helper](https://docs.rs/tantivy-helper): v?, 
+- [tantivy-helper](https://docs.rs/tantivy-helper): v0.3.1, Full-text search for Rust: Tantivy wrapper with autocomplete, highlighting, and typed queries
 
 ## Docs
 
